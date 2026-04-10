@@ -1,0 +1,40 @@
+mahasiswa = [
+    ["asep", "10121001"],
+    ["budi", "10121002"],
+    ["cecep", "10121003"]
+]
+
+nilai = [
+    [50, 70, 40, 80],
+    [78, 78, 80, 65],
+    [57, 88, 67, 69]
+]
+
+rata_mahasiswa = []
+for i in range(len(nilai)):
+    rata = sum(nilai[i]) / len(nilai[i])
+    rata_mahasiswa.append(rata)
+
+max_rata = max(rata_mahasiswa)
+index_max = rata_mahasiswa.index(max_rata)
+
+print("Mahasiswa Terpintar:")
+print(mahasiswa[index_max][1], "(NIM:", mahasiswa[index_max][0], ")")
+print("Rata-rata:", max_rata)
+
+rata_mk = []
+jumlah_mk = len(nilai[0])
+
+for j in range(jumlah_mk):
+    total = 0
+    for i in range(len(nilai)):
+        total += nilai[i][j]
+    rata = total / len(nilai)
+    rata_mk.append(rata)
+
+min_rata = min(rata_mk)
+index_min = rata_mk.index(min_rata)
+
+print("\nMata Kuliah dengan Nilai Terkecil:")
+print("MK", index_min + 1)
+print("Rata-rata:", min_rata)
